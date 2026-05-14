@@ -59,14 +59,14 @@ Target: cafe, coffee shop, restoran kecil, bakery, UMKM kuliner.
 
 Harga awal rekomendasi:
 
-- Rp150.000 - Rp300.000: edit nama, nomor WA, menu, warna, foto
-- Rp500.000 - Rp1.000.000: termasuk copywriting, deploy, domain, revisi ringan
+- Rp50.000 - Rp100.000: edit nama, nomor WA, menu, warna, foto
+- Rp200.000 - Rp500.000: termasuk copywriting, deploy, domain, revisi ringan
 
 ### Pesan jualan singkat
 
 Halo Kak, saya bantu buat landing page cafe/restoran yang bisa menampilkan menu, foto, lokasi, dan tombol WhatsApp order/reservasi.
 
-Contoh demo: [LINK DEMO]
+Contoh demo: https://cafe-landing-page-drab.vercel.app
 
 Bisa bantu custom nama brand, menu, foto, dan nomor WhatsApp. Cocok supaya pelanggan lebih gampang lihat info cafe dan langsung order/reservasi.
 
